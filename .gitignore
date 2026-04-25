@@ -1,0 +1,8 @@
+# Ignore a specific folder
+DukeMMTC/
+
+# Ignore all zip files
+*.zip
+
+# Ignore images starting with "upscaled"
+upscaled*.jpg
